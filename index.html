@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Clock</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="row">
+        <h1 class="app-title">Live Clock</h1>
+        <label class="toggle">
+          <input id="formatToggle" type="checkbox" />
+          <span>24-hour</span>
+        </label>
+      </header>
+
+      <div class="time" id="time">--:--:--</div>
+      <div class="date" id="date">Loading date…</div>
+
+      <footer class="row meta">
+        <div id="tz"></div>
+        <button id="syncBtn" class="sync" title="Resync clock">↻ Sync</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
